@@ -6,7 +6,7 @@ import {
   View,
 } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import "./global.css";
+import "../global.css";
 
 const data = [
   { id: "1", city: "New York", title: "Modern Apartment", price: "$2,500" },
